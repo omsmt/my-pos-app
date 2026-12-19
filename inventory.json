@@ -605,7 +605,7 @@
         "category": "Dragon Ball Singles",
         "cost": 0.48,
         "price": 5.0,
-        "quantity": 1
+        "quantity": 0
     },
     {
         "sku": "DBS-060",
@@ -749,7 +749,7 @@
         "category": "Games",
         "cost": 17.34,
         "price": 40.0,
-        "quantity": 1
+        "quantity": 0
     },
     {
         "sku": "G-004",
@@ -757,7 +757,7 @@
         "category": "Games",
         "cost": 17.34,
         "price": 40.0,
-        "quantity": 1
+        "quantity": 0
     },
     {
         "sku": "G-005",
@@ -765,7 +765,7 @@
         "category": "Games",
         "cost": 17.34,
         "price": 40.0,
-        "quantity": 1
+        "quantity": 0
     },
     {
         "sku": "G-006",
@@ -837,7 +837,7 @@
         "category": "Games",
         "cost": 4.06,
         "price": 10.0,
-        "quantity": 1
+        "quantity": 0
     },
     {
         "sku": "G-017",
@@ -845,7 +845,7 @@
         "category": "Games",
         "cost": 4.06,
         "price": 10.0,
-        "quantity": 1
+        "quantity": 0
     },
     {
         "sku": "G-018",
@@ -853,7 +853,7 @@
         "category": "Games",
         "cost": 4.06,
         "price": 10.0,
-        "quantity": 1
+        "quantity": 0
     },
     {
         "sku": "G-019",
@@ -1141,7 +1141,7 @@
         "category": "Keytags",
         "cost": 1.2,
         "price": 5.0,
-        "quantity": 2
+        "quantity": 1
     },
     {
         "sku": "K-009",
@@ -1253,7 +1253,7 @@
         "category": "Keytags",
         "cost": 1.2,
         "price": 5.0,
-        "quantity": 7
+        "quantity": 6
     },
     {
         "sku": "K-024",
@@ -1349,7 +1349,7 @@
         "category": "Keytags",
         "cost": 1.2,
         "price": 5.0,
-        "quantity": 3
+        "quantity": 1
     },
     {
         "sku": "K-036",
@@ -1533,7 +1533,7 @@
         "category": "Keytags",
         "cost": 1.2,
         "price": 5.0,
-        "quantity": 3
+        "quantity": 2
     },
     {
         "sku": "K-059",
@@ -1557,7 +1557,7 @@
         "category": "Keytags",
         "cost": 1.099,
         "price": 5.0,
-        "quantity": 4
+        "quantity": 3
     },
     {
         "sku": "K-062",
@@ -1565,7 +1565,7 @@
         "category": "Keytags",
         "cost": 1.2,
         "price": 5.0,
-        "quantity": 23
+        "quantity": 22
     },
     {
         "sku": "K-063",
@@ -1677,7 +1677,7 @@
         "category": "Keytags",
         "cost": 1.2,
         "price": 5.0,
-        "quantity": 15
+        "quantity": 14
     },
     {
         "sku": "K-077",
@@ -1717,7 +1717,7 @@
         "category": "Keytags",
         "cost": 1.2,
         "price": 5.0,
-        "quantity": 2
+        "quantity": 1
     },
     {
         "sku": "K-083",
@@ -1749,7 +1749,7 @@
         "category": "Keytags",
         "cost": 1.2,
         "price": 5.0,
-        "quantity": 7
+        "quantity": 6
     },
     {
         "sku": "K-087",
@@ -1829,7 +1829,7 @@
         "category": "Keytags",
         "cost": 1.099,
         "price": 5.0,
-        "quantity": 4
+        "quantity": 3
     },
     {
         "sku": "K-098",
@@ -1861,7 +1861,7 @@
         "category": "Keytags",
         "cost": 1.2,
         "price": 5.0,
-        "quantity": 3
+        "quantity": 2
     },
     {
         "sku": "K-102",
@@ -1901,7 +1901,7 @@
         "category": "Keytags",
         "cost": 1.2,
         "price": 5.0,
-        "quantity": 3
+        "quantity": 2
     },
     {
         "sku": "K-107",
@@ -2461,7 +2461,7 @@
         "category": "One Piece Singles",
         "cost": 1.074,
         "price": 5.0,
-        "quantity": 1
+        "quantity": 0
     },
     {
         "sku": "OPS-004",
@@ -2541,7 +2541,7 @@
         "category": "One Piece Singles",
         "cost": 1.26,
         "price": 4.0,
-        "quantity": 4
+        "quantity": 3
     },
     {
         "sku": "OPS-015",
@@ -2613,7 +2613,7 @@
         "category": "One Piece Singles",
         "cost": 1.0,
         "price": 9.0,
-        "quantity": 1
+        "quantity": 0
     },
     {
         "sku": "OPS-025",
@@ -2733,7 +2733,7 @@
         "category": "Pins",
         "cost": 0.68,
         "price": 5.0,
-        "quantity": 0
+        "quantity": -1
     },
     {
         "sku": "P-009",
@@ -2741,7 +2741,7 @@
         "category": "Pins",
         "cost": 1.085,
         "price": 5.0,
-        "quantity": 5
+        "quantity": 4
     },
     {
         "sku": "P-010",
@@ -2749,7 +2749,7 @@
         "category": "Pins",
         "cost": 1.78,
         "price": 5.0,
-        "quantity": 5
+        "quantity": 4
     },
     {
         "sku": "P-011",
@@ -2829,7 +2829,7 @@
         "category": "Pins",
         "cost": 0.58,
         "price": 5.0,
-        "quantity": 75
+        "quantity": 73
     },
     {
         "sku": "P-021",
@@ -2837,7 +2837,7 @@
         "category": "Pins",
         "cost": 0.58,
         "price": 5.0,
-        "quantity": 76
+        "quantity": 75
     },
     {
         "sku": "P-022",
@@ -2853,7 +2853,7 @@
         "category": "Pins",
         "cost": 0.84,
         "price": 5.0,
-        "quantity": 9
+        "quantity": 8
     },
     {
         "sku": "P-024",
@@ -3077,7 +3077,7 @@
         "category": "Plush",
         "cost": 5.154,
         "price": 15.0,
-        "quantity": 0
+        "quantity": -2
     },
     {
         "sku": "PL-006",
@@ -3093,7 +3093,7 @@
         "category": "Plush",
         "cost": 0.0,
         "price": 10.0,
-        "quantity": 0
+        "quantity": -2
     },
     {
         "sku": "PO-001",
@@ -3165,15 +3165,15 @@
         "category": "Pokemon Singles",
         "cost": 0.0,
         "price": 2.0,
-        "quantity": 4
+        "quantity": 3
     },
     {
         "sku": "PS-005",
         "description": "Arcanine EX SR SV 092/078",
         "category": "Pokemon Singles",
-        "cost": 5.063,
+        "cost": 5.2412,
         "price": 17.0,
-        "quantity": 3
+        "quantity": 5
     },
     {
         "sku": "PS-006",
@@ -3229,7 +3229,7 @@
         "category": "Pokemon Singles",
         "cost": 5.01,
         "price": 11.0,
-        "quantity": 1
+        "quantity": 0
     },
     {
         "sku": "PS-013",
@@ -3277,14 +3277,14 @@
         "category": "Pokemon Singles",
         "cost": 0.0,
         "price": 9.0,
-        "quantity": 1
+        "quantity": 0
     },
     {
         "sku": "PS-019",
         "description": "Charizard 025/185 Cracked Ice Holo",
         "category": "Pokemon Singles",
         "cost": 0.0,
-        "price": 35.0,
+        "price": 65.0,
         "quantity": 1
     },
     {
@@ -3301,7 +3301,7 @@
         "category": "Pokemon Singles",
         "cost": 0.0,
         "price": 7.0,
-        "quantity": 4
+        "quantity": 3
     },
     {
         "sku": "PS-022",
@@ -3412,7 +3412,7 @@
         "description": "Delphox Break 072/078 Japanese",
         "category": "Pokemon Singles",
         "cost": 0.0,
-        "price": 12.0,
+        "price": 18.0,
         "quantity": 1
     },
     {
@@ -3460,7 +3460,7 @@
         "description": "Eevee 011/012 Holo Japanese",
         "category": "Pokemon Singles",
         "cost": 1.0,
-        "price": 50.0,
+        "price": 45.0,
         "quantity": 1
     },
     {
@@ -3637,7 +3637,7 @@
         "category": "Pokemon Singles",
         "cost": 5.01,
         "price": 9.0,
-        "quantity": 2
+        "quantity": 0
     },
     {
         "sku": "PS-064",
@@ -3668,7 +3668,7 @@
         "description": "Lucario V 004/021 Japanese",
         "category": "Pokemon Singles",
         "cost": 0.0,
-        "price": 5.0,
+        "price": 3.0,
         "quantity": 4
     },
     {
@@ -3740,7 +3740,7 @@
         "description": "Mega Abomasnow EX 076/063 SR",
         "category": "Pokemon Singles",
         "cost": 5.27,
-        "price": 3.0,
+        "price": 4.0,
         "quantity": 2
     },
     {
@@ -3748,7 +3748,7 @@
         "description": "Mega Absol EX 079/063 SR",
         "category": "Pokemon Singles",
         "cost": 6.338,
-        "price": 6.0,
+        "price": 5.0,
         "quantity": 8
     },
     {
@@ -3772,7 +3772,7 @@
         "description": "Mega Latias EX 079/063 SR",
         "category": "Pokemon Singles",
         "cost": 5.33,
-        "price": 8.0,
+        "price": 5.0,
         "quantity": 8
     },
     {
@@ -3788,7 +3788,7 @@
         "description": "Mega Manectric EX 077/063 SR",
         "category": "Pokemon Singles",
         "cost": 4.53,
-        "price": 5.0,
+        "price": 3.0,
         "quantity": 1
     },
     {
@@ -3804,7 +3804,7 @@
         "description": "Mega Venusaur EX 076/063 SR",
         "category": "Pokemon Singles",
         "cost": 13.0887,
-        "price": 15.0,
+        "price": 14.0,
         "quantity": 24
     },
     {
@@ -4212,7 +4212,7 @@
         "description": "Volcarona V 069/067 SR Japanese",
         "category": "Pokemon Singles",
         "cost": 0.0,
-        "price": 5.0,
+        "price": 8.0,
         "quantity": 1
     },
     {
@@ -4228,7 +4228,7 @@
         "description": "Weavile 061/096 Holo Japanese",
         "category": "Pokemon Singles",
         "cost": 1.0,
-        "price": 5.0,
+        "price": 12.0,
         "quantity": 1
     },
     {
@@ -4388,7 +4388,7 @@
         "description": "Iron Crown 214/187 SAR Japanese",
         "category": "Pokemon Singles",
         "cost": 5.55,
-        "price": 10.0,
+        "price": 8.0,
         "quantity": 3
     },
     {
@@ -4412,7 +4412,7 @@
         "description": "Mega Lucario EX 078/063 SR Japanese",
         "category": "Pokemon Singles",
         "cost": 10.83,
-        "price": 15.0,
+        "price": 12.0,
         "quantity": 14
     },
     {
@@ -4836,7 +4836,7 @@
         "description": "Shining Fates Mini Tin Display of 10 tins",
         "category": "Pokemon Sealed",
         "cost": 135.0,
-        "price": 450.0,
+        "price": 550.0,
         "quantity": 1
     },
     {
@@ -4852,7 +4852,7 @@
         "description": "Jolteon Vmax Premium Collection Box",
         "category": "Pokemon Sealed",
         "cost": 80.0,
-        "price": 650.0,
+        "price": 620.0,
         "quantity": 1
     },
     {
@@ -4869,14 +4869,14 @@
         "category": "Pokemon Sealed",
         "cost": 100.0,
         "price": 520.0,
-        "quantity": 1
+        "quantity": 0
     },
     {
         "sku": "PSE-008",
         "description": "Evolving Skies Elite Trainer Box Art 1 Jolteon",
         "category": "Pokemon Sealed",
         "cost": 90.0,
-        "price": 850.0,
+        "price": 820.0,
         "quantity": 1
     },
     {
@@ -4940,7 +4940,7 @@
         "description": "Heart Gold Soul Silver Spanish Booster Pack",
         "category": "Pokemon Sealed",
         "cost": 25.0,
-        "price": 130.0,
+        "price": 140.0,
         "quantity": 4
     },
     {
@@ -4948,7 +4948,7 @@
         "description": "Team Up Spanish Booster Pack",
         "category": "Pokemon Sealed",
         "cost": 9.75,
-        "price": 250.0,
+        "price": 200.0,
         "quantity": 4
     },
     {
@@ -5093,7 +5093,7 @@
         "category": "Yugioh Singles",
         "cost": 2.19,
         "price": 10.0,
-        "quantity": 1
+        "quantity": 0
     },
     {
         "sku": "YS-005",
@@ -5267,9 +5267,9 @@
         "sku": "YS-026",
         "description": "Dark Magician Girl RD/G001-JP002 Rush Duel",
         "category": "Yugioh Singles",
-        "cost": 2.939,
+        "cost": 3.726,
         "price": 30.0,
-        "quantity": 4
+        "quantity": 6
     },
     {
         "sku": "YS-027",
@@ -5349,7 +5349,7 @@
         "category": "Yugioh Singles",
         "cost": 0.27,
         "price": 4.0,
-        "quantity": 5
+        "quantity": 4
     },
     {
         "sku": "YS-037",
@@ -5469,7 +5469,7 @@
         "category": "Yugioh Singles",
         "cost": 0.0,
         "price": 3.0,
-        "quantity": 16
+        "quantity": 15
     },
     {
         "sku": "YS-052",
@@ -5611,9 +5611,9 @@
         "sku": "YS-070",
         "description": "Pot of Greed RD/G001-JP003 Rush Duel",
         "category": "Yugioh Singles",
-        "cost": 2.939,
+        "cost": 2.7191,
         "price": 5.0,
-        "quantity": 15
+        "quantity": 17
     },
     {
         "sku": "YS-071",
@@ -5629,7 +5629,7 @@
         "category": "Yugioh Singles",
         "cost": 1.582,
         "price": 4.0,
-        "quantity": 13
+        "quantity": 12
     },
     {
         "sku": "YS-073",
@@ -5637,7 +5637,7 @@
         "category": "Yugioh Singles",
         "cost": 0.923,
         "price": 8.0,
-        "quantity": 4
+        "quantity": 3
     },
     {
         "sku": "YS-074",
@@ -5669,7 +5669,7 @@
         "category": "Yugioh Singles",
         "cost": 0.82,
         "price": 5.0,
-        "quantity": 1
+        "quantity": 0
     },
     {
         "sku": "YS-078",
@@ -5709,7 +5709,7 @@
         "category": "Yugioh Singles",
         "cost": 0.0,
         "price": 3.0,
-        "quantity": 32
+        "quantity": 31
     },
     {
         "sku": "YS-083",
@@ -5731,9 +5731,9 @@
         "sku": "YS-085",
         "description": "Ultimate Flag Mech Ace Breaker RD/G001-JP001 Rush Duel",
         "category": "Yugioh Singles",
-        "cost": 2.939,
+        "cost": 2.761,
         "price": 3.0,
-        "quantity": 19
+        "quantity": 21
     },
     {
         "sku": "YS-086",
@@ -5997,7 +5997,7 @@
         "category": "Pokemon Singles",
         "cost": 0.0,
         "price": 15.0,
-        "quantity": 1
+        "quantity": 0
     },
     {
         "sku": "PS-218",
@@ -6053,7 +6053,7 @@
         "category": "Pokemon Singles",
         "cost": 0.0,
         "price": 5.0,
-        "quantity": 1
+        "quantity": 0
     },
     {
         "sku": "PS-225",
@@ -6061,7 +6061,7 @@
         "category": "Pokemon Singles",
         "cost": 0.0,
         "price": 6.0,
-        "quantity": 1
+        "quantity": 0
     },
     {
         "sku": "PS-226",
@@ -6301,7 +6301,7 @@
         "category": "Yugioh Singles",
         "cost": 0.27,
         "price": 3.0,
-        "quantity": 7
+        "quantity": 6
     },
     {
         "sku": "YS-100",
@@ -6309,7 +6309,7 @@
         "category": "Yugioh Singles",
         "cost": 0.27,
         "price": 5.0,
-        "quantity": 4
+        "quantity": 1
     },
     {
         "sku": "YS-101",
@@ -6317,7 +6317,7 @@
         "category": "Yugioh Singles",
         "cost": 0.27,
         "price": 5.0,
-        "quantity": 2
+        "quantity": 1
     },
     {
         "sku": "YS-102",
@@ -6325,7 +6325,7 @@
         "category": "Yugioh Singles",
         "cost": 0.27,
         "price": 6.0,
-        "quantity": 3
+        "quantity": 2
     },
     {
         "sku": "YS-103",
@@ -6659,9 +6659,9 @@
         "sku": "PS-261",
         "description": "Gardevoir & Sylveon GX 031/055",
         "category": "Pokemon Singles",
-        "cost": 35.02,
+        "cost": 29.5067,
         "price": 50.0,
-        "quantity": 1
+        "quantity": 3
     },
     {
         "sku": "PS-262",
@@ -6675,16 +6675,16 @@
         "sku": "PS-263",
         "description": "Raikou EX 092/076 SR",
         "category": "Pokemon Singles",
-        "cost": 5.28,
+        "cost": 5.215,
         "price": 9.0,
-        "quantity": 1
+        "quantity": 2
     },
     {
         "sku": "PS-264",
         "description": "Haunter 022/021",
         "category": "Pokemon Singles",
         "cost": 14.5467,
-        "price": 30.0,
+        "price": 25.0,
         "quantity": 1
     },
     {
@@ -6692,7 +6692,7 @@
         "description": "Yugioh Old Bandai Yugi",
         "category": "Yugioh Singles",
         "cost": 2.22,
-        "price": 0,
+        "price": 20.0,
         "quantity": 1
     },
     {
@@ -6700,7 +6700,7 @@
         "description": "Yugioh Old Bandai Shadi",
         "category": "Yugioh Singles",
         "cost": 1.43,
-        "price": 0,
+        "price": 12.0,
         "quantity": 1
     },
     {
@@ -6708,7 +6708,7 @@
         "description": "Yugioh Old Bandai Tristan",
         "category": "Yugioh Singles",
         "cost": 1.43,
-        "price": 0,
+        "price": 12.0,
         "quantity": 1
     },
     {
@@ -6796,7 +6796,7 @@
         "description": "Kyogre 080/076 AR",
         "category": "Pokemon Singles",
         "cost": 10.5014,
-        "price": 13.0,
+        "price": 11.0,
         "quantity": 4
     },
     {
@@ -6804,7 +6804,7 @@
         "description": "Groudon 084/076 AR",
         "category": "Pokemon Singles",
         "cost": 10.02,
-        "price": 13.0,
+        "price": 11.0,
         "quantity": 8
     },
     {
@@ -6813,7 +6813,7 @@
         "category": "Pokemon Singles",
         "cost": 4.59,
         "price": 10.0,
-        "quantity": 1
+        "quantity": 0
     },
     {
         "sku": "PS-278",
@@ -6836,7 +6836,7 @@
         "description": "Steelix 074/066 AR",
         "category": "Pokemon Singles",
         "cost": 7.76,
-        "price": 13.0,
+        "price": 10.0,
         "quantity": 1
     },
     {
@@ -6925,7 +6925,7 @@
         "category": "Pokemon Singles",
         "cost": 10.14,
         "price": 25.0,
-        "quantity": 2
+        "quantity": 1
     },
     {
         "sku": "PS-288",
@@ -6988,7 +6988,7 @@
         "description": "Suicune V 068/067",
         "category": "Pokemon Singles",
         "cost": 5.98,
-        "price": 15.0,
+        "price": 20.0,
         "quantity": 1
     },
     {
@@ -7029,7 +7029,7 @@
         "category": "Yugioh Singles",
         "cost": 3.356,
         "price": 7.0,
-        "quantity": 5
+        "quantity": 4
     },
     {
         "sku": "YS-146",
@@ -7037,14 +7037,14 @@
         "category": "Yugioh Singles",
         "cost": 3.4127,
         "price": 10.0,
-        "quantity": 15
+        "quantity": 14
     },
     {
         "sku": "YS-147",
         "description": "Toon Dark Magician Girl BE02-JP207",
         "category": "Yugioh Singles",
         "cost": 11.34,
-        "price": 0,
+        "price": 25.0,
         "quantity": 1
     },
     {
@@ -7140,7 +7140,7 @@
         "description": "Gouging Fire 098/071 UR",
         "category": "Pokemon Singles",
         "cost": 8.55,
-        "price": 17.0,
+        "price": 15.0,
         "quantity": 1
     },
     {
@@ -7164,7 +7164,7 @@
         "description": "Azumarill Neo Holo 184",
         "category": "Pokemon Singles",
         "cost": 13.07,
-        "price": 0,
+        "price": 17.0,
         "quantity": 1
     },
     {
@@ -7340,7 +7340,7 @@
         "description": "Mega Lucario EX 228/193 MA PSA 10",
         "category": "Pokemon Graded",
         "cost": 66.0,
-        "price": 85.0,
+        "price": 80.0,
         "quantity": 1
     },
     {
@@ -7388,7 +7388,7 @@
         "description": "Kingambit 089/078 AR PSA 10",
         "category": "Pokemon Graded",
         "cost": 39.6,
-        "price": 85.0,
+        "price": 60.0,
         "quantity": 1
     },
     {
@@ -7525,7 +7525,7 @@
         "category": "Yugioh Singles",
         "cost": 1.93,
         "price": 6.0,
-        "quantity": 3
+        "quantity": 2
     },
     {
         "sku": "YS-157",
@@ -7621,7 +7621,7 @@
         "category": "One Piece Singles",
         "cost": 0.53,
         "price": 2.0,
-        "quantity": 1
+        "quantity": 0
     },
     {
         "sku": "OPS-030",
@@ -7645,7 +7645,7 @@
         "category": "One Piece Singles",
         "cost": 0.53,
         "price": 2.0,
-        "quantity": 1
+        "quantity": 0
     },
     {
         "sku": "OPS-033",
@@ -8036,7 +8036,7 @@
         "description": "Blue Eyes Toon Dragon PS-00 Secret Rare",
         "category": "Yugioh Singles",
         "cost": 13.49,
-        "price": 30.0,
+        "price": 40.0,
         "quantity": 2
     },
     {
@@ -8061,7 +8061,7 @@
         "category": "Pokemon Sealed",
         "cost": 1.58,
         "price": 5.0,
-        "quantity": 35
+        "quantity": 32
     },
     {
         "sku": "PSE-019",
@@ -8069,11 +8069,11 @@
         "category": "Pokemon Sealed",
         "cost": 1.58,
         "price": 5.0,
-        "quantity": 45
+        "quantity": 44
     },
     {
         "sku": "YSE-014",
-        "description": "Yugioh Revoution Booster Box Japanese",
+        "description": "Yugioh Revolution Booster Box Japanese",
         "category": "Yugioh Sealed",
         "cost": 33.8,
         "price": 85.0,
@@ -8092,7 +8092,7 @@
         "description": "Zorua & Zoroark RX Box Sealed Japanese",
         "category": "Pokemon Sealed",
         "cost": 15.84,
-        "price": 50.0,
+        "price": 30.0,
         "quantity": 1
     },
     {
@@ -8116,15 +8116,15 @@
         "description": "BULK - Pokemon",
         "category": "Pokemon Singles",
         "cost": 0.0,
-        "price": 0,
-        "quantity": -187
+        "price": 0.1,
+        "quantity": -192
     },
     {
         "sku": "YS-185",
         "description": "BULK - Yugioh",
         "category": "Yugioh Singles",
         "cost": 0.0,
-        "price": 0,
+        "price": 0.1,
         "quantity": 1
     },
     {
@@ -8132,7 +8132,7 @@
         "description": "BULK - Naruto",
         "category": "Naruto Singles",
         "cost": 0.0,
-        "price": 0,
+        "price": 0.1,
         "quantity": 1
     },
     {
@@ -8165,7 +8165,7 @@
         "category": "Yugioh Singles",
         "cost": 0.26,
         "price": 5.0,
-        "quantity": 3
+        "quantity": 2
     },
     {
         "sku": "YS-188",
@@ -8173,7 +8173,7 @@
         "category": "Yugioh Singles",
         "cost": 0.56,
         "price": 4.0,
-        "quantity": 9
+        "quantity": 8
     },
     {
         "sku": "YS-189",
@@ -8205,7 +8205,7 @@
         "category": "Yugioh Singles",
         "cost": 0.28,
         "price": 3.0,
-        "quantity": 3
+        "quantity": 2
     },
     {
         "sku": "YS-193",
@@ -8229,7 +8229,7 @@
         "category": "Yugioh Singles",
         "cost": 0.28,
         "price": 3.0,
-        "quantity": 3
+        "quantity": 2
     },
     {
         "sku": "YS-196",
@@ -8309,7 +8309,7 @@
         "category": "Yugioh Singles",
         "cost": 1.77,
         "price": 15.0,
-        "quantity": 2
+        "quantity": 1
     },
     {
         "sku": "YS-206",
@@ -8405,7 +8405,7 @@
         "category": "Yugioh Singles",
         "cost": 1.06,
         "price": 8.0,
-        "quantity": 3
+        "quantity": 2
     },
     {
         "sku": "YS-218",
@@ -8581,7 +8581,7 @@
         "category": "Yugioh Singles",
         "cost": 0.16,
         "price": 3.0,
-        "quantity": 18
+        "quantity": 17
     },
     {
         "sku": "YS-240",
@@ -8637,7 +8637,7 @@
         "category": "Yugioh Singles",
         "cost": 0.39,
         "price": 4.0,
-        "quantity": 9
+        "quantity": 8
     },
     {
         "sku": "YS-247",
@@ -8645,7 +8645,7 @@
         "category": "Yugioh Singles",
         "cost": 0.76,
         "price": 5.0,
-        "quantity": 5
+        "quantity": 4
     },
     {
         "sku": "YS-248",
@@ -8701,7 +8701,7 @@
         "category": "Yugioh Singles",
         "cost": 0.53,
         "price": 5.0,
-        "quantity": 1
+        "quantity": 0
     },
     {
         "sku": "YS-255",
@@ -8811,9 +8811,9 @@
         "sku": "YG-007",
         "description": "Dark Magician Girl RD/G001-JP002 PSA 9",
         "category": "Yugioh Graded",
-        "cost": 43.54,
+        "cost": 41.77,
         "price": 90.0,
-        "quantity": 1
+        "quantity": 2
     },
     {
         "sku": "PS-322",
@@ -8821,7 +8821,7 @@
         "category": "Pokemon Singles",
         "cost": 33.2357,
         "price": 60.0,
-        "quantity": 7
+        "quantity": 6
     },
     {
         "sku": "PS-323",
@@ -8829,7 +8829,7 @@
         "category": "Pokemon Singles",
         "cost": 4.9,
         "price": 10.0,
-        "quantity": 6
+        "quantity": 5
     },
     {
         "sku": "PS-324",
@@ -8845,7 +8845,7 @@
         "category": "Pokemon Graded",
         "cost": 41.695,
         "price": 90.0,
-        "quantity": 2
+        "quantity": 1
     },
     {
         "sku": "PG-046",
@@ -8869,7 +8869,7 @@
         "category": "Pokemon Singles",
         "cost": 12.44,
         "price": 16.0,
-        "quantity": 3
+        "quantity": 2
     },
     {
         "sku": "PS-326",
@@ -8949,7 +8949,7 @@
         "category": "Yugioh Singles",
         "cost": 0.91,
         "price": 3.0,
-        "quantity": 3
+        "quantity": 2
     },
     {
         "sku": "YS-265",
@@ -9004,16 +9004,16 @@
         "description": "Mega Lucario 088/063 SAR",
         "category": "Pokemon Singles",
         "cost": 53.84,
-        "price": 85.0,
+        "price": 75.0,
         "quantity": 1
     },
     {
         "sku": "PS-329",
         "description": "Raikou 108/076 SAR",
         "category": "Pokemon Singles",
-        "cost": 30.11,
-        "price": 50.0,
-        "quantity": 1
+        "cost": 27.61,
+        "price": 55.0,
+        "quantity": 3
     },
     {
         "sku": "PS-330",
@@ -9028,7 +9028,7 @@
         "description": "Mega Charizard X 223/193 MA PSA 9",
         "category": "Pokemon Graded",
         "cost": 49.97,
-        "price": 65.0,
+        "price": 80.0,
         "quantity": 1
     },
     {
@@ -9045,6 +9045,366 @@
         "category": "Pokemon Singles",
         "cost": 0.0,
         "price": 2.0,
+        "quantity": 1
+    },
+    {
+        "sku": "YS-269",
+        "description": "Dark Magician YAS1-JP015 Ultra Rare",
+        "category": "Yugioh Singles",
+        "cost": 1.74,
+        "price": 6.0,
+        "quantity": 3
+    },
+    {
+        "sku": "YS-270",
+        "description": "Baby Dragon YAS2-JP10 Ultra Rare",
+        "category": "Yugioh Singles",
+        "cost": 1.13,
+        "price": 6.0,
+        "quantity": 3
+    },
+    {
+        "sku": "YS-271",
+        "description": "Time Wizard YAS2-JP07 Ultra Rare",
+        "category": "Yugioh Singles",
+        "cost": 1.13,
+        "price": 6.0,
+        "quantity": 3
+    },
+    {
+        "sku": "YS-272",
+        "description": "Thousand Dragon YAS2-JP37 Ultra Rare",
+        "category": "Yugioh Singles",
+        "cost": 1.13,
+        "price": 6.0,
+        "quantity": 3
+    },
+    {
+        "sku": "YS-273",
+        "description": "Harpie Lady Sisters RD/5TH1-JP032 Rush Duel",
+        "category": "Yugioh Singles",
+        "cost": 1.09,
+        "price": 7.0,
+        "quantity": 4
+    },
+    {
+        "sku": "YS-274",
+        "description": "Silent Magician, the Silent Fighter YAC1-JP010 Overframe Ultra Rare",
+        "category": "Yugioh Singles",
+        "cost": 7.37,
+        "price": 18.0,
+        "quantity": 3
+    },
+    {
+        "sku": "YS-275",
+        "description": "Perfect Eclosion - Perfectly Ultimate Great Moth YAC1-JP002 Overframe Ultra Rare",
+        "category": "Yugioh Singles",
+        "cost": 5.85,
+        "price": 8.0,
+        "quantity": 1
+    },
+    {
+        "sku": "YS-276",
+        "description": "Harpie Lady - Elegant Egotist YAC1-JP003 Overframe Ultra Rare",
+        "category": "Yugioh Singles",
+        "cost": 11.54,
+        "price": 35.0,
+        "quantity": 1
+    },
+    {
+        "sku": "YS-277",
+        "description": "Blue Eyes White Dragon YAS3-JP005 ENG Ultra Rare",
+        "category": "Yugioh Singles",
+        "cost": 14.38,
+        "price": 35.0,
+        "quantity": 2
+    },
+    {
+        "sku": "YS-278",
+        "description": "Blue Eyes White Dragon YAS3-JP004 Ultra Rare",
+        "category": "Yugioh Singles",
+        "cost": 14.38,
+        "price": 30.0,
+        "quantity": 2
+    },
+    {
+        "sku": "YS-279",
+        "description": "Blue Eyes White Dragon YAS3-JP003 Ultra Rare",
+        "category": "Yugioh Singles",
+        "cost": 4.15,
+        "price": 10.0,
+        "quantity": 2
+    },
+    {
+        "sku": "YS-280",
+        "description": "Blue Eyes Ultimate Dragon YAS3-JP037 Ultra Rare",
+        "category": "Yugioh Singles",
+        "cost": 4.15,
+        "price": 10.0,
+        "quantity": 2
+    },
+    {
+        "sku": "PS-332",
+        "description": "Raikou 024/076 RR",
+        "category": "Pokemon Singles",
+        "cost": 5.15,
+        "price": 2.0,
+        "quantity": 2
+    },
+    {
+        "sku": "PS-333",
+        "description": "Raging Bolt 089/071 SR",
+        "category": "Pokemon Singles",
+        "cost": 3.15,
+        "price": 5.0,
+        "quantity": 1
+    },
+    {
+        "sku": "PS-334",
+        "description": "Buizel 082/078 AR",
+        "category": "Pokemon Singles",
+        "cost": 3.19,
+        "price": 6.0,
+        "quantity": 1
+    },
+    {
+        "sku": "PS-335",
+        "description": "Persian 089/078 AR",
+        "category": "Pokemon Singles",
+        "cost": 3.19,
+        "price": 10.0,
+        "quantity": 1
+    },
+    {
+        "sku": "PS-336",
+        "description": "Ninetales 080/078 AR",
+        "category": "Pokemon Singles",
+        "cost": 3.435,
+        "price": 10.0,
+        "quantity": 2
+    },
+    {
+        "sku": "PS-337",
+        "description": "Blastoise 081/078 AR",
+        "category": "Pokemon Singles",
+        "cost": 10.3,
+        "price": 22.0,
+        "quantity": 1
+    },
+    {
+        "sku": "PG-049",
+        "description": "Ivysaur 167/165 AR PSA 9",
+        "category": "Pokemon Graded",
+        "cost": 35.49,
+        "price": 65.0,
+        "quantity": 1
+    },
+    {
+        "sku": "PG-050",
+        "description": "Ninetales 110/108 AR PSA 9",
+        "category": "Pokemon Graded",
+        "cost": 35.49,
+        "price": 80.0,
+        "quantity": 1
+    },
+    {
+        "sku": "PG-051",
+        "description": "Raichu V 106/100 SR PSA 9",
+        "category": "Pokemon Graded",
+        "cost": 34.34,
+        "price": 80.0,
+        "quantity": 1
+    },
+    {
+        "sku": "A-024",
+        "description": "Dark Magician Girl Sleeves JP",
+        "category": "Accessories",
+        "cost": 3.24,
+        "price": 15.0,
+        "quantity": 1
+    },
+    {
+        "sku": "PS-338",
+        "description": "Charizard EX 134/108 SAR",
+        "category": "Pokemon Singles",
+        "cost": 46.84,
+        "price": 250.0,
+        "quantity": 1
+    },
+    {
+        "sku": "PS-339",
+        "description": "Chien-Pao ex 261/193 SIR",
+        "category": "Pokemon Singles",
+        "cost": 19.92,
+        "price": 35.0,
+        "quantity": 1
+    },
+    {
+        "sku": "PS-340",
+        "description": "Ninetales 17/110 Holo Legendary Collection",
+        "category": "Pokemon Singles",
+        "cost": 0.0,
+        "price": 65.0,
+        "quantity": 1
+    },
+    {
+        "sku": "PS-341",
+        "description": "Machamp 8/102 Holo 1st Edition",
+        "category": "Pokemon Singles",
+        "cost": 0.0,
+        "price": 35.0,
+        "quantity": 1
+    },
+    {
+        "sku": "PS-342",
+        "description": "Bulbasaur 1/18 Holo Detective Pikachu",
+        "category": "Pokemon Singles",
+        "cost": 0.0,
+        "price": 3.0,
+        "quantity": 1
+    },
+    {
+        "sku": "PS-343",
+        "description": "Charmander 4/18 Holo Detective Pikachu",
+        "category": "Pokemon Singles",
+        "cost": 0.0,
+        "price": 3.0,
+        "quantity": 1
+    },
+    {
+        "sku": "PS-344",
+        "description": "Scyther Jungle Holo Japanese",
+        "category": "Pokemon Singles",
+        "cost": 13.61,
+        "price": 25.0,
+        "quantity": 1
+    },
+    {
+        "sku": "PS-345",
+        "description": "Rocket's Scyther Gym Japanese",
+        "category": "Pokemon Singles",
+        "cost": 13.61,
+        "price": 35.0,
+        "quantity": 1
+    },
+    {
+        "sku": "PS-346",
+        "description": "Lt. Surge's Fearow Gym Japanese",
+        "category": "Pokemon Singles",
+        "cost": 13.61,
+        "price": 55.0,
+        "quantity": 1
+    },
+    {
+        "sku": "PS-347",
+        "description": "Brock's Rhydon Gym Japanese",
+        "category": "Pokemon Singles",
+        "cost": 13.61,
+        "price": 15.0,
+        "quantity": 1
+    },
+    {
+        "sku": "PS-348",
+        "description": "Bastiodon 091/081 AR",
+        "category": "Pokemon Singles",
+        "cost": 0.0,
+        "price": 3.0,
+        "quantity": 1
+    },
+    {
+        "sku": "PS-349",
+        "description": "Hop's Trevenant 204/193 AR",
+        "category": "Pokemon Singles",
+        "cost": 0.0,
+        "price": 2.0,
+        "quantity": 1
+    },
+    {
+        "sku": "PS-350",
+        "description": "Psyduck 024/203 Reverse Holo",
+        "category": "Pokemon Singles",
+        "cost": 0.0,
+        "price": 4.0,
+        "quantity": 1
+    },
+    {
+        "sku": "PS-351",
+        "description": "Magikarp 32/147 Reverse Holo",
+        "category": "Pokemon Singles",
+        "cost": 0.0,
+        "price": 4.0,
+        "quantity": 1
+    },
+    {
+        "sku": "YS-281",
+        "description": "Cyber Valley PTDN-EN010 Super Rare",
+        "category": "Yugioh Singles",
+        "cost": 0.0,
+        "price": 17.0,
+        "quantity": 1
+    },
+    {
+        "sku": "YS-282",
+        "description": "Cyber End Dragon STON-ENSE1 Super Rare",
+        "category": "Yugioh Singles",
+        "cost": 0.0,
+        "price": 3.0,
+        "quantity": 1
+    },
+    {
+        "sku": "YS-283",
+        "description": "Chimeratech Fortress Dragon CT07-EN013 Super Rare",
+        "category": "Yugioh Singles",
+        "cost": 0.0,
+        "price": 10.0,
+        "quantity": 2
+    },
+    {
+        "sku": "YS-284",
+        "description": "Cyber Eltanin JUMP-EN038 Ultra Rare",
+        "category": "Yugioh Singles",
+        "cost": 0.0,
+        "price": 17.0,
+        "quantity": 2
+    },
+    {
+        "sku": "YS-285",
+        "description": "Endless Decay JUMP-EN056",
+        "category": "Yugioh Singles",
+        "cost": 0.0,
+        "price": 4.0,
+        "quantity": 2
+    },
+    {
+        "sku": "PS-352",
+        "description": "Jolteon SWSH094 Promo",
+        "category": "Pokemon Singles",
+        "cost": 0.0,
+        "price": 8.0,
+        "quantity": 1
+    },
+    {
+        "sku": "PS-353",
+        "description": "Flareon SWSH041 Promo",
+        "category": "Pokemon Singles",
+        "cost": 0.0,
+        "price": 8.0,
+        "quantity": 1
+    },
+    {
+        "sku": "PS-354",
+        "description": "Eevee SWSH042 Promo",
+        "category": "Pokemon Singles",
+        "cost": 0.0,
+        "price": 15.0,
+        "quantity": 1
+    },
+    {
+        "sku": "PS-355",
+        "description": "Mew Black Star Promo 8",
+        "category": "Pokemon Singles",
+        "cost": 0.0,
+        "price": 15.0,
         "quantity": 1
     }
 ]
